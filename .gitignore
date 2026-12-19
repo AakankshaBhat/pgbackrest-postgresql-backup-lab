@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.gz
+*.backup
+*.dump
+*.pem
+*.key
+.env

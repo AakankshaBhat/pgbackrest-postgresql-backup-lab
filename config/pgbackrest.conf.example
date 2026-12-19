@@ -1,0 +1,13 @@
+# pgBackRest Configuration Example
+# PostgreSQL 18 local backup lab
+
+[global]
+repo1-path=/var/lib/pgbackrest
+repo1-retention-full=2
+start-fast=y
+process-max=2
+log-level-console=info
+
+[pg18-lab]
+pg1-path=/var/lib/postgresql/18/main
+pg1-port=5432
