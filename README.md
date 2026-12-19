@@ -32,7 +32,7 @@ The implementation uses PostgreSQL 18 on Ubuntu Server with a local filesystem-b
 
 ## Environment Configuration
 
-### PostgreSQL
+## PostgreSQL
 
 - Version: PostgreSQL 18.6
 - Cluster: `18/main`
@@ -41,7 +41,7 @@ The implementation uses PostgreSQL 18 on Ubuntu Server with a local filesystem-b
 - WAL level: `replica`
 - Archive mode: `on`
 
-##Detailed Documentation
+## Detailed Documentation
 
 - [Backup and WAL Archiving](docs/backup-and-wal-archiving.md)
 - [Retention Policy](docs/retention-policy.md)
