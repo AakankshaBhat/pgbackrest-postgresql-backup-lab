@@ -6,9 +6,6 @@ This project demonstrates PostgreSQL backup management using **pgBackRest**(an o
 The lab focuses on configuring pgBackRest, enabling PostgreSQL WAL archiving, implementing different backup types, inspecting backup chains, and validating repository retention behaviour.
 The implementation uses PostgreSQL 18 on Ubuntu Server with a local filesystem-based backup repository.
 
-> **Project status:** Phase 1 — Backup, WAL Archiving and Retention: Implemented and tested.  
-> Phase 2 — Restore, Point-in-Time Recovery (PITR) and Recovery Validation: Planned.
-
 ## Objectives
 
 - Understand pgBackRest architecture and configuration.
