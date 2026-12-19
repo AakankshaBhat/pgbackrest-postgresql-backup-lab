@@ -30,9 +30,7 @@ The implementation uses PostgreSQL 18 on Ubuntu Server with a local filesystem-b
 | PostgreSQL Port | 5432 |
 | Database Cluster | 18/main |
 
-## Environment Configuration
-
-## PostgreSQL
+## PostgreSQL Environment Configuration
 
 - Version: PostgreSQL 18.6
 - Cluster: `18/main`
